@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFFFF"
+    tools:context=".HangmanActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:layout_width="394dp"
+        android:layout_marginLeft="5dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+
+        <Button
+            android:id="@+id/Can1"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:backgroundTint="#FFFFFFFF"
+            android:padding="1dp"
+            android:paddingStart="1dp"
+            android:paddingTop="1dp"
+            android:paddingEnd="9dp"
+            android:paddingBottom="1dp"
+            android:text="Cancel"
+            android:textColor="@color/black"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/Cat1"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:text="Category"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/Coins1"
+            android:layout_width="90dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="right"
+            android:layout_marginRight="10dp"
+            android:text="Coins:"
+            android:textColor="@color/black"
+            android:textSize="15sp" />
+
+
+    </androidx.appcompat.widget.Toolbar>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="00:00:00"
+            android:gravity="center"
+            android:layout_marginLeft="15dp"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"
+            android:id="@+id/Timer"/>
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="368dp"
+        android:id="@+id/Relative1">
+
+        <ImageView
+            android:id="@+id/image1"
+            android:layout_width="wrap_content"
+            android:layout_height="368dp"
+            android:src="@drawable/f8"/>
+
+        <TextView
+            android:id="@+id/gameResultTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="#BB4444"
+            android:layout_centerInParent="true"/>
+    </RelativeLayout>
+
+
+
+    <LinearLayout
+        android:id="@+id/BackWord"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="#FFFFFFFF"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="20dp" >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="_ _ ABCD_ _ _ _ "
+            android:gravity="center"
+            android:textSize="26sp"
+            android:letterSpacing="0.3"
+            android:id="@+id/word"
+            />
+    </LinearLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:background="#FFFFFFFF"
+        android:textSize="18sp"
+        tools:text="Used Letters: A,B,C,D,E,F,G"
+        android:id="@+id/lettersUsedTextView"/>
+
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:id="@+id/Buttons">
+    <Button
+        android:layout_width="115dp"
+        android:layout_height="wrap_content"
+        android:text="Letter"
+        android:id="@+id/Letter"
+        android:backgroundTint="#0CB164"
+        android:gravity="center"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="5dp"/>
+
+    <LinearLayout
+        android:id="@+id/h3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/SeeWrong"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="10dp"
+            android:backgroundTint="#E14085"
+            android:gravity="center"
+            android:text="see wrong" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/h4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/UndoL"
+            android:layout_width="125dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="8dp"
+            android:backgroundTint="#5651EF"
+            android:gravity="center"
+            android:text="Undo Letter" />
+    </LinearLayout>
+
+
+</LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/Relative2"
+        android:layout_gravity="center">
+
+
+    <LinearLayout
+            android:id="@+id/lettersParentLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:background="#FFFFFFFF">
+            <LinearLayout
+                android:id="@+id/lettersRow1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/a"
+            android:text="A"
+            style="@style/LetterTextView" />
+
+        <TextView
+            android:id="@+id/b"
+            android:text="B"
+            style="@style/LetterTextView" />
+        <TextView
+            android:id="@+id/c"
+            android:text="C"
+            style="@style/LetterTextView" />
+        <TextView
+            android:id="@+id/d"
+            android:text="D"
+            style="@style/LetterTextView" />
+        <TextView
+            android:id="@+id/e"
+            android:text="E"
+            style="@style/LetterTextView" />
+        <TextView
+            android:id="@+id/f"
+            android:text="F"
+            style="@style/LetterTextView" />
+        <TextView
+            android:id="@+id/g"
+            android:text="G"
+            style="@style/LetterTextView" />
+        <TextView
+            android:id="@+id/h"
+            android:text="H"
+            style="@style/LetterTextView" />
+        <TextView
+            android:id="@+id/i"
+            android:text="I"
+            style="@style/LetterTextView" />
+        <TextView
+            android:id="@+id/j"
+            android:text="J"
+            style="@style/LetterTextView" />
+        <TextView
+            android:id="@+id/k"
+            android:text="K"
+            style="@style/LetterTextView" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lettersRow2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/l"
+                    android:text="L"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/m"
+                    android:text="M"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/n"
+                    android:text="N"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/o"
+                    android:text="O"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/p"
+                    android:text="P"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/q"
+                    android:text="Q"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/r"
+                    android:text="R"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/s"
+                    android:text="S"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/t"
+                    android:text="T"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/u"
+                    android:text="U"
+                    style="@style/LetterTextView" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/lettersRow3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/v"
+                    android:text="V"
+                    style="@style/LetterTextView" />
+
+                <TextView
+                    android:id="@+id/w"
+                    android:text="W"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/x"
+                    android:text="X"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/y"
+                    android:text="Y"
+                    style="@style/LetterTextView" />
+                <TextView
+                    android:id="@+id/z"
+                    android:text="Z"
+                    style="@style/LetterTextView" />
+
+
+            </LinearLayout>
+
+    </LinearLayout>
+        <Button
+            android:id="@+id/NewGame"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:backgroundTint="#E14085"
+            android:gravity="center"
+            android:text="New game" />
+    </RelativeLayout>
+
+</LinearLayout>

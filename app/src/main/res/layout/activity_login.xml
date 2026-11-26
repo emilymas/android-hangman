@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="28dp"
+    tools:context=".LoginActivity">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Already have an account?"
+            android:textStyle="bold"
+            android:textSize="30dp"
+            android:layout_marginTop="50dp"
+            android:id="@+id/lText"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="please login with your information"/>
+    <View
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:boxBackgroundMode="none">
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:hint="Email Address"
+            android:textSize="20dp"
+            android:id="@+id/lEmail"/>
+
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:boxBackgroundMode="none">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_gravity="center"
+            android:hint="Password"
+            android:textSize="20dp"
+            android:inputType="textPassword"
+            android:id="@+id/lPassword"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+
+        <androidx.appcompat.widget.Toolbar
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+
+            <Button
+                android:id="@+id/lCancel1"
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:layout_gravity="left"
+                android:backgroundTint="#1094D5"
+                android:gravity="center"
+                android:text="Cancel"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/lLogin1"
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:layout_gravity="right"
+                android:backgroundTint="#1094D5"
+                android:gravity="center"
+                android:layout_marginRight="15dp"
+                android:text="Login"
+                android:textSize="16sp" />
+
+
+        </androidx.appcompat.widget.Toolbar>
+
+
+    </LinearLayout>

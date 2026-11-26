@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFFFF"
+    tools:context=".MainActivity">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="normal"
+            android:text="Hangman Game"
+            android:textAlignment="center"
+            android:textSize="40dp"
+            android:textColor="#0C0C0C"
+            android:layout_marginTop="40dp"
+            android:id="@+id/eText"/>
+
+    <LinearLayout
+        android:id="@+id/Background1"
+        android:layout_width="wrap_content"
+        android:layout_height="617dp"
+        android:layout_margin="5dp"
+        android:layout_marginLeft="50dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/Background2"
+            android:layout_width="384dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/p2"
+            android:orientation="vertical"></LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A _ _ _ _"
+            android:textSize="45dp"
+            android:textColor="#0C0C0C"
+            android:gravity="center"
+            android:id="@+id/Word"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="  A  B  C  D  E  F  G  H  I  J  K  L"
+            android:textSize="27dp"
+            android:layout_gravity="center"
+            android:textColor="#0C0C0C"
+            android:id="@+id/Abc1"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="   M  N  O  P  Q  R  S  T  U"
+            android:textSize="27dp"
+            android:layout_gravity="center"
+            android:textColor="#0C0C0C"
+            android:id="@+id/Abc2"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="V  W  X  Y  Z"
+            android:textSize="27dp"
+            android:textColor="#0C0C0C"
+            android:layout_gravity="center"
+            android:id="@+id/Abc3"/>
+
+        <Button
+            android:id="@+id/bSkip"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="310dp"
+            android:layout_marginRight="5dp"
+            android:backgroundTint="#FBFCFD"
+            android:text="Skip"
+            android:textColor="@color/black"
+            android:textSize="20dp"
+            android:textStyle="normal" />
+
+    </LinearLayout>
+</LinearLayout>
